@@ -1,6 +1,6 @@
 ---
 name: policy-diff-comparison
-description: 逐条比对中国石化等大型企业的制度/管理办法新旧版本（旧版PDF vs 修订稿DOC/DOCX），输出带变更类型、新旧条款内容、变化要点的Excel差异对照表。适用于用户提供"旧制度PDF + 修订稿Word"并要求"逐条比对变化""输出比对差异Excel"的场景。
+description: 逐条比对SCC等大型企业的制度/管理办法新旧版本（旧版PDF vs 修订稿DOC/DOCX），输出带变更类型、新旧条款内容、变化要点的Excel差异对照表。适用于用户提供"旧制度PDF + 修订稿Word"并要求"逐条比对变化""输出比对差异Excel"的场景。
 ---
 
 # 制度修订比对（Policy Diff Comparison）
