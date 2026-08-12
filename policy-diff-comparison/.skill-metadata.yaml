@@ -1,0 +1,55 @@
+examples:
+  - id: compare-policy-pdf-docx
+    title:
+      zh: 比对制度新旧版本并输出差异Excel
+      en: Compare policy versions and export Excel diff
+    description:
+      zh: 用户提供旧制度PDF和修订稿Word，逐条比对并输出Excel差异对照表
+      en: User provides an old policy PDF and a revised Word draft; compare clause by clause and export an Excel diff table
+    prompt:
+      zh: |-
+        PDF文件是旧制度，doc是准备修订的制度，帮我逐条比对变化，并通过excel列表输出比对的差异
+
+        旧制度PDF：{{旧制度PDF路径}}
+        修订稿Word：{{修订稿路径}}
+      en: |-
+        The PDF is the old policy and the doc is the draft revision. Compare them clause by clause and output the differences as an Excel table.
+
+        Old policy PDF: {{old policy PDF path}}
+        Revised draft: {{draft path}}
+  - id: extract-policy-pdf
+    title:
+      zh: 提取制度PDF全文
+      en: Extract policy PDF text
+    description:
+      zh: 从带电子水印的制度PDF中提取干净全文
+      en: Extract clean full text from a watermarked policy PDF
+    prompt:
+      zh: |-
+        请提取这份制度PDF的全文，过滤掉电子水印行，输出为txt文件：
+
+        PDF文件：{{PDF路径}}
+        输出路径：{{输出txt路径}}
+      en: |-
+        Extract the full text of this policy PDF, filtering out electronic watermark lines, and save as txt:
+
+        PDF file: {{PDF path}}
+        Output path: {{output txt path}}
+  - id: structure-overview-diff
+    title:
+      zh: 输出章节结构对照与总体修订方向
+      en: Output chapter mapping and overall revision direction
+    description:
+      zh: 在逐条比对基础上，额外生成新旧章节结构对照和总体修订方向概述
+      en: Beyond clause-level diff, generate a chapter-structure mapping and an overall revision summary
+    prompt:
+      zh: |-
+        对比完成后，请额外整理新旧版本的章节结构对照（旧章节→新章节→调整说明），并总结总体修订方向，写入Excel的第二个工作表：
+
+        旧制度PDF：{{旧制度PDF路径}}
+        修订稿Word：{{修订稿路径}}
+      en: |-
+        After the diff, also prepare a chapter-structure mapping (old chapter → new chapter → change notes) and summarize the overall revision direction into the second sheet of the Excel:
+
+        Old policy PDF: {{old policy PDF path}}
+        Revised draft: {{draft path}}
